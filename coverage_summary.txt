@@ -1,0 +1,7 @@
+Reading tracefile coverage.info.
+Summary coverage rate:
+  source files: 14
+  lines.......: 88.4% (251 of 284 lines)
+  functions...: 91.7% (77 of 84 functions)
+Message summary:
+  no messages were reported

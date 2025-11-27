@@ -1,0 +1,12 @@
+# Игнорируем всё кроме нужных файлов
+*
+!README.md
+!fuzzer_stats
+!dragonfly_fuzz_wrapper.cpp
+!coverage.info
+!coverage_summary.txt
+!test_cases/
+!fuzzing_corpus/
+!coverage_report/
+!coverage_report_gcovr/
+!/.gitignore
